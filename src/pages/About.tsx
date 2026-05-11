@@ -28,7 +28,7 @@ export default function About() {
         <div className="md:col-span-5 relative group">
           <div className="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-brand-coral/30"></div>
           <img 
-            alt="Eileen Grubba" 
+            alt="Shweta Maval" 
             className="w-full grayscale hover:grayscale-0 transition-all duration-700 drop-shadow-2xl rounded-sm"
             src="https://ais-pre-22sk7euhleka435rpr2u6b-142698724020.asia-southeast1.run.app/input_file_0.png"
             referrerPolicy="no-referrer"
@@ -40,7 +40,7 @@ export default function About() {
           <div className="space-y-2">
             <p className="text-brand-coral font-bold text-[10px] tracking-[0.2em] uppercase">The Artist</p>
             <h1 className="text-6xl md:text-8xl font-headline font-bold leading-tight -ml-1">
-              Eileen<br /><span className="text-brand-ink/90">Grubba.</span>
+              Shweta<br /><span className="text-brand-ink/90">Maval.</span>
             </h1>
           </div>
           
@@ -49,7 +49,7 @@ export default function About() {
               "Every performance is a chance to connect and inspire."
             </p>
             <p>
-              Eileen Grubba is a multi-talented actress, emcee, and model known for her captivating screen presence and professional versatility. With a career spanning across film, television, and live events, she brings a unique blend of elegance and intensity to every project.
+              Shweta Maval is a multi-talented actress, emcee, and model known for her captivating screen presence and professional versatility. With a career spanning across film, television, and live events, she brings a unique blend of elegance and intensity to every project.
             </p>
             <p>
               Her approach combines deep emotional intelligence with a sharp, professional edge—always striving to elevate the narrative and engage the audience in a meaningful way.

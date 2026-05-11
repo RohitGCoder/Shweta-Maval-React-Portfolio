@@ -1,7 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { motion } from "motion/react";
 import { cn } from "@/lib/utils";
-import { Twitter, Facebook, Instagram, Youtube } from "lucide-react";
+import { Twitter, Instagram, Youtube } from "lucide-react";
 
 const navItems = [
   { name: "Home", path: "/" },
@@ -14,9 +14,9 @@ const navItems = [
 ];
 
 const socialLinks = [
-  { icon: Instagram, href: "#" },
-  { icon: Facebook, href: "#" },
-  { icon: Youtube, href: "#" },
+  { icon: Instagram, href: "#", label: "Instagram" },
+  { icon: Twitter, href: "#", label: "Twitter" },
+  { icon: Youtube, href: "#", label: "YouTube" },
 ];
 
 export default function Navbar() {
@@ -31,7 +31,7 @@ export default function Navbar() {
       <div className="flex justify-between items-center w-full px-6 md:px-12 py-1 max-w-screen-2xl mx-auto">
         {!isHome ? (
           <Link to="/" className="text-xl md:text-2xl font-headline font-bold text-brand-ink tracking-tight">
-            Eileen Grubba
+            Shweta Maval
           </Link>
         ) : (
           <div /> // Empty space for layout balance on Home
@@ -55,20 +55,25 @@ export default function Navbar() {
         )}
 
         <div className="flex items-center gap-4">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2">
             {socialLinks.map((social, idx) => (
-              <a
+              <motion.a
                 key={idx}
                 href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={social.label}
+                whileHover={{ scale: 1.15, y: -2 }}
+                whileTap={{ scale: 0.9 }}
                 className={cn(
-                  "w-5 h-5 rounded-full flex items-center justify-center transition-all",
-                  isHome 
-                    ? "bg-white/5 text-white hover:bg-brand-coral hover:scale-110" 
-                    : "bg-brand-ink/10 text-brand-ink/60 hover:bg-brand-coral hover:text-white"
+                  "w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300",
+                  isHome
+                    ? "bg-white/10 text-white/80 hover:bg-brand-coral hover:text-white hover:shadow-lg hover:shadow-brand-coral/30"
+                    : "bg-brand-ink/5 text-brand-ink/50 hover:bg-brand-coral hover:text-white hover:shadow-lg hover:shadow-brand-coral/30"
                 )}
               >
-                <social.icon size={8} />
-              </a>
+                <social.icon size={18} />
+              </motion.a>
             ))}
           </div>
           {!isHome && (

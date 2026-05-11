@@ -36,7 +36,7 @@ export default function Home() {
             initial={{ opacity: 1 }}
             exit={{ opacity: 0, scale: 1.1, filter: "blur(20px)" }}
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute inset-0 z-[100] flex flex-col md:flex-row items-center justify-center px-6 md:px-20 gap-12 pt-32"
+            className="absolute inset-0 z-100 flex flex-col md:flex-row items-center justify-center px-6 md:px-20 gap-12 pt-32"
           >
             <motion.div
               initial={{ x: -50, opacity: 0 }}
@@ -45,7 +45,7 @@ export default function Home() {
               className="text-center flex-1"
             >
               <h1 className="text-6xl md:text-8xl font-bold tracking-tighter text-brand-ink mb-4 font-headline leading-none">
-                Eileen <br /> Grubba
+                Shweta <br /> Maval
               </h1>
               <p className="text-[10px] uppercase tracking-[0.5em] text-brand-coral mb-8 font-bold">
                 ACTRESS, EMCEE, MODEL, VLOGGER
@@ -115,7 +115,7 @@ export default function Home() {
                     y: { duration: 0.8 },
                     filter: { duration: 0.8 },
                   }}
-                  alt="Eileen Grubba"
+                  alt="Shweta Maval"
                   className="absolute bottom-0 h-full w-auto object-contain object-bottom will-change-[transform,filter]"
                   src={images[currentImageIndex]}
                   referrerPolicy="no-referrer"
@@ -176,7 +176,7 @@ export default function Home() {
                       scale: { duration: 3, ease: "linear" },
                       filter: { duration: 0.8 },
                     }}
-                    alt="Eileen Grubba"
+                    alt="Shweta Maval"
                     className="absolute bottom-0 h-[120%] w-auto object-contain object-bottom will-change-[transform,filter]"
                     src={images[currentImageIndex]}
                     referrerPolicy="no-referrer"
@@ -252,7 +252,7 @@ export default function Home() {
                     transition={{ delay: 1.5, duration: 1 }}
                     className="writing-vertical text-[9px] uppercase tracking-[1.2em] text-brand-muted/20 font-bold block"
                   >
-                    ESTABLISHED ARTIST & ADVOCATE
+                    ESTABLISHED ARTIST & EMCEE
                   </motion.span>
                 </div>
               </div>

@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="w-full py-12 px-6 md:px-12 bg-brand-paper border-t border-brand-ink/5">
       <div className="flex flex-col md:flex-row justify-between items-center gap-8 w-full max-w-screen-2xl mx-auto">
         <div className="text-lg font-headline font-bold text-brand-ink">
-          Eileen Grubba
+          Shweta Maval
         </div>
         
         <div className="flex gap-8 font-medium text-[10px] uppercase tracking-widest text-brand-muted">
@@ -15,7 +15,7 @@ export default function Footer() {
         </div>
         
         <div className="font-medium text-brand-muted/50 text-[10px] uppercase tracking-widest">
-          © 2024. ALL RIGHTS RESERVED.
+          © 2026. ALL RIGHTS RESERVED.
         </div>
       </div>
     </footer>
