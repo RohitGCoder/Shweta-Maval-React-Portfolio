@@ -11,7 +11,7 @@ const XIcon = ({ size = 18 }: { size?: number }) => (
 
 const navItems = [
   { name: "Home", path: "/" },
-  { name: "Portfolio", path: "/portfolio" },
+  { name: "Introduction", path: "/introduction" },
   { name: "Vlogs", path: "/vlogs" },
   { name: "Press", path: "/press" },
   { name: "Speaking", path: "/speaking" },
