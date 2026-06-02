@@ -63,7 +63,8 @@ export default function Introduction() {
             Explore My <span className="text-brand-coral">Creative</span> Journey
           </h1>
           <p className="text-base md:text-lg text-white/80 leading-relaxed font-light mb-8">
-            Discover the multifaceted dimensions of my career across diverse fields of performance and artistry.
+            Discover the multifaceted dimensions of my career across diverse fields of performance and artistry.Shweta Maval is the epitome of hard work, passion, and talent. Perfect Actress, Chic Model, Incredible Dancer/Choreographer, and Outstanding
+            Anchor is a unique blend of skill. People are captivated by her grace, charm, humor, flair, and presence of mind. She has performed in movies, television shows, short films, advertisements, and other acting roles; modeling assignments of all kinds; and the largest dance and choreography events. She is also prepared to rock your event because she has over 1500 international and national event experiences under her belt. She enjoys traveling and has worked in both domestic and international locations.
           </p>
         </motion.div>
 
@@ -84,33 +85,29 @@ export default function Introduction() {
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className={`group relative w-full flex items-center justify-between px-6 py-4 rounded-full border-2 transition-all duration-500 overflow-hidden bg-white/20 backdrop-blur-sm ${
-                  selectedCategory === category.name
+                className={`group relative w-full flex items-center justify-between px-6 py-4 rounded-full border-2 transition-all duration-500 overflow-hidden bg-white/20 backdrop-blur-sm ${selectedCategory === category.name
                     ? "border-brand-coral bg-brand-coral text-white"
                     : "border-white/30 hover:border-brand-coral hover:bg-brand-coral"
-                }`}
+                  }`}
               >
                 {/* Background slide effect */}
-                <div className={`absolute inset-0 bg-brand-coral translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out ${
-                  selectedCategory === category.name ? "translate-x-0" : ""
-                }`}></div>
+                <div className={`absolute inset-0 bg-brand-coral translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out ${selectedCategory === category.name ? "translate-x-0" : ""
+                  }`}></div>
 
                 {/* Content */}
                 <div className="relative z-10 flex items-center justify-between w-full">
-                  <span className={`text-sm md:text-base font-bold uppercase tracking-wider transition-colors duration-300 ${
-                    selectedCategory === category.name
+                  <span className={`text-sm md:text-base font-bold uppercase tracking-wider transition-colors duration-300 ${selectedCategory === category.name
                       ? "text-white"
                       : "text-brand-ink group-hover:text-white"
-                  }`}>
+                    }`}>
                     {category.name}
                   </span>
 
                   {/* Arrow indicator */}
-                  <div className={`relative z-10 w-8 h-8 rounded-full border-2 flex items-center justify-center transition-all duration-300 ${
-                    selectedCategory === category.name
+                  <div className={`relative z-10 w-8 h-8 rounded-full border-2 flex items-center justify-center transition-all duration-300 ${selectedCategory === category.name
                       ? "bg-white text-brand-coral border-white"
                       : "bg-brand-coral/10 text-brand-coral border-brand-coral/30 group-hover:bg-white group-hover:text-brand-coral group-hover:border-white"
-                  }`}>
+                    }`}>
                     <svg
                       width="12"
                       height="12"
@@ -121,7 +118,7 @@ export default function Introduction() {
                       strokeLinecap="round"
                       strokeLinejoin="round"
                     >
-                      <path d="M9 18l6-6-6-6"/>
+                      <path d="M9 18l6-6-6-6" />
                     </svg>
                   </div>
                 </div>
